@@ -92,8 +92,8 @@ The following charts are taken directly from the Google Sheets dashboard develop
 
 | File / Folder | Description |
 |---|---|
-| `E-Commerce Sales Performance Analysis.xlsx` | Analysis workbook containing the data, pivot tables and dashboard |
-| `images/` | Seven individual dashboard visualisations |
+| [E-Commerce Sales Performance Analysis.xlsx](./E-Commerce%20Sales%20Performance%20Analysis.xlsx) | Excel workbook containing the data, pivot tables and dashboard |
+| [images/](./images/) | Seven individual dashboard visualisations |
 
 ## Project Scope
 
